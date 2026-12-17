@@ -167,6 +167,8 @@ summary { cursor: pointer; color: var(--accent); font-weight: 700; padding-block
 .grid th:nth-child(5),.grid td:nth-child(5){width:13%}
 .grid th:nth-child(6),.grid td:nth-child(6){width:20%}
 .grid th{white-space:nowrap;padding-left:2px;padding-right:2px}
+.tos{border:1px solid var(--line);border-radius:8px;padding:6px 14px;background:var(--bg);font-size:0.85rem;line-height:1.8}
+.tos p,.tos ol{margin:0 0 .7em}.tos .tos-t{margin:.6em 0;font-size:1rem}.tos h4{margin:1em 0 .4em;font-size:.9rem}.tos ol{padding-left:1.4em}
 </style>
 
 <main>
@@ -233,6 +235,41 @@ summary { cursor: pointer; color: var(--accent); font-weight: 700; padding-block
       </ul>
       <p style="white-space:nowrap">このツールの作成者 → X: <a class="linkbtn" href="https://x.com/zaboaaaa" target="_blank" rel="noopener noreferrer">@zaboaaaa</a> <img class="authorimg" src="data:image/webp;base64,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" alt="" width="32" height="15"></p>
       <p style="margin-top:1.4em">協力者:<a class="linkbtn" href="https://x.com/Ztik_mhxx" target="_blank" rel="noopener noreferrer">@Ztik_mhxx</a></p>
+      <p><a href="#tosBox" class="linkbtn" id="tosBtn" role="button" aria-expanded="false" aria-controls="tosBox">利用規約</a></p>
+      <div id="tosBox" class="tos" hidden>
+<h3 class="tos-t">利用規約</h3>
+<h4>第1条 著作権</h4>
+<p>本ツールのプログラムおよび作者が作成した部分の著作権は、作者に帰属します。</p>
+<p>本ツールに含まれる第三者提供のデータについては、当該データの提供者が有する権利を尊重するものとします。</p>
+<h4>第2条 利用・改変</h4>
+<p>本ツールは、個人・法人、営利・非営利を問わず、自由に利用することができます。</p>
+<p>また、以下の行為を許可します。</p>
+<ol>
+<li>本ツールおよびそのソースコードの閲覧・取得</li>
+<li>本ツールの動作解析・調査</li>
+<li>ソースコードの複製および改変</li>
+<li>改変したツールの実行および利用</li>
+<li>本ツールを利用・組み込んだ別のツールやサービスの開発</li>
+<li>本ツールおよびその改変物・派生物の再頒布および公開</li>
+<li>商用目的での利用、改変および再頒布</li>
+</ol>
+<h4>第3条 再頒布・派生物の公開について</h4>
+<p>本ツールおよびその改変物・派生物を再頒布・公開する際には、以下の事項を推奨します。</p>
+<ol>
+<li>可能な限り、公開・配布前に作者へ連絡すること。</li>
+<li>元となったツールの名称および配布元へのリンクを掲載すること。</li>
+<li>改変を行った場合は、その内容や変更箇所を明記すること。</li>
+<li>元のツールと改変物・派生物が混同されないようにすること。</li>
+</ol>
+<p>事前の連絡が難しい場合は、公開・配布後の報告でも構いません。</p>
+<p>これらの連絡・報告は、作者が改変物・派生物を把握することを目的としたものであり、再頒布・公開の許可条件ではありません。</p>
+<h4>第4条 既存の個別許諾について</h4>
+<p>本規約の制定以前に、作者から個別に利用許諾を受けているものについては、当該許諾の内容を優先します。</p>
+<p>本規約の制定以前から公開されている改変物・派生物についても、作者が個別に許可したものについては、引き続きその公開および利用を認めます。</p>
+<h4>第5条 免責事項</h4>
+<p>本ツールの利用によって生じたいかなる損害についても、作者は責任を負いません。</p>
+<p>本ツールは現状有姿で提供され、作者はその完全性、正確性および動作を保証しません。</p>
+      </div>
     </div>
   </details>
 
@@ -2877,6 +2914,13 @@ function renderAdd(chains) {
   $('addClose').onclick = () => cancelAdd();
 }
 $('addSearchBtn').addEventListener('click', runAddSearch);
+
+$('tosBtn').addEventListener('click', e => {
+  e.preventDefault();
+  const box = $('tosBox'), open = box.hidden;
+  box.hidden = !open;
+  $('tosBtn').setAttribute('aria-expanded', String(open));
+});
 
 renderNotice();
 renderSelect();
